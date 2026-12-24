@@ -1,0 +1,19 @@
+390 destination 1 finite 3D geometry, visible camera, static/dynamic draw PASS
+390 destination 2 finite 3D geometry, visible camera, static/dynamic draw PASS
+390 destination 3 finite 3D geometry, visible camera, static/dynamic draw PASS
+390 destination 4 finite 3D geometry, visible camera, static/dynamic draw PASS
+390 destination 5 finite 3D geometry, visible camera, static/dynamic draw PASS
+390 destination 6 finite 3D geometry, visible camera, static/dynamic draw PASS
+390 destination 7 finite 3D geometry, visible camera, static/dynamic draw PASS
+390 destination 8 finite 3D geometry, visible camera, static/dynamic draw PASS
+390 destination 9 finite 3D geometry, visible camera, static/dynamic draw PASS
+1365 destination 1 finite 3D geometry, visible camera, static/dynamic draw PASS
+1365 destination 2 finite 3D geometry, visible camera, static/dynamic draw PASS
+1365 destination 3 finite 3D geometry, visible camera, static/dynamic draw PASS
+1365 destination 4 finite 3D geometry, visible camera, static/dynamic draw PASS
+1365 destination 5 finite 3D geometry, visible camera, static/dynamic draw PASS
+1365 destination 6 finite 3D geometry, visible camera, static/dynamic draw PASS
+1365 destination 7 finite 3D geometry, visible camera, static/dynamic draw PASS
+1365 destination 8 finite 3D geometry, visible camera, static/dynamic draw PASS
+1365 destination 9 finite 3D geometry, visible camera, static/dynamic draw PASS
+Camera, zoom, context-loss fallback PASS

@@ -7,13 +7,15 @@
 <meta name="description" content="A Christmas adventure for Prati, from Mihir.">
 <meta name="robots" content="noindex,nofollow">
 <title>Under the Same Stars · Prati &amp; Mihir</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 <script src="gift-config.js" defer></script>
-<script src="world.js" defer></script>
-<script src="game.js" defer></script>
+<script src="world.js?v=4" defer></script>
+<script src="world3d.js?v=4" defer></script>
+<script src="game.js?v=4" defer></script>
 </head>
 <body>
 <main id="app">
+  <canvas id="world3d" aria-hidden="true" hidden></canvas>
   <canvas id="world" aria-label="Interactive winter garden with Prati and Mihir"></canvas>
   <div class="vignette"></div>
   <section id="intro" class="intro" aria-labelledby="intro-title">
@@ -22,7 +24,7 @@
       <div class="eyebrow"><span class="tiny-star">✦</span> A Christmas keepsake <span class="tiny-star">✦</span></div>
       <h1 id="intro-title">Under the<br>same <em>stars.</em></h1>
       <p class="dedication">For <strong id="recipient">Prati</strong>, from <strong id="sender">Mihir</strong></p>
-      <p class="intro-description">A little winter world filled with 40 favourite memories. Find eight memory lanterns, hidden Christmas treasures, and little challenges designed for the two of you.</p>
+      <p class="intro-description">A little winter world filled with 40 favourite memories. Find eight memory lanterns, flying reindeer, hidden Christmas treasures and festive games.</p>
       <button class="primary" id="start"><span>Open your Christmas gift</span><span aria-hidden="true">→</span></button>
       <button class="text-btn" id="intro-tour">Take the guided journey instead</button>
     </div>
@@ -34,7 +36,8 @@
       <div class="wordmark"><span class="star-mark">✦</span><div><strong>Under the Same Stars</strong><small>Prati <span>♡</span> Mihir</small></div></div>
       <button class="icon-button" id="map-toggle" aria-label="Open trail map" title="Trail map">⌖</button>
       <button class="icon-button" id="zoom-toggle" aria-label="Zoom in or out" aria-pressed="false" title="Closer view">+</button>
-      <button class="icon-button" id="sound-toggle" aria-label="Mute ornament sounds" aria-pressed="true" title="Ornament sounds">♪</button>
+      <button class="icon-button" id="music-toggle" aria-label="Mute background music" aria-pressed="true" title="Background music">♫</button>
+      <button class="icon-button" id="sound-toggle" aria-label="Mute sound effects" aria-pressed="true" title="Sound effects">♪</button>
       <button class="icon-button" id="help" aria-label="How to play" title="How to play">?</button>
     </header>
     <div class="quest" role="status">
@@ -43,6 +46,7 @@
       <div class="quest-destination" id="destination-name">Lantern Grove</div>
       <div class="quest-detail" id="destination-detail">Follow the golden glow.</div>
       <button id="route" class="small-button">Walk there <span>↗</span></button>
+      <button id="santa-game" class="small-button santa-button">🎅 Christmas arcade <span>↗</span></button>
       <button id="journal" class="journal-button" aria-label="Open Christmas treasure box"><span>🎁 <b id="ornament-count">0 / 16</b></span><span>✦ <b id="activity-count">0 / 8</b></span><span>›</span></button>
     </div>
     <div id="trail-map" class="map-panel" hidden>
@@ -60,6 +64,7 @@
       </div>
       <div class="control-center"><span class="compass">✧</span><small>WALK TOGETHER</small><span class="desktop-hint">WASD / arrows · tap to discover</span></div>
       <div class="action-stack">
+        <button id="camera" class="round-action" aria-label="Rotate camera" title="Rotate camera"><span>↻</span><small>View</small></button>
         <button id="dance" class="round-action" aria-label="Dance together" title="Dance together"><span>♡</span><small>Dance</small></button>
         <button id="album" class="round-action" aria-label="Open memory album" title="Memory album"><span>▧</span><small>Album</small></button>
       </div>
