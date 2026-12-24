@@ -1,0 +1,54 @@
+390 station 1 gallery, challenge and lantern PASS
+390 station 2 gallery, challenge and lantern PASS
+390 station 3 gallery, challenge and lantern PASS
+390 station 4 gallery, challenge and lantern PASS
+390 station 5 gallery, challenge and lantern PASS
+390 station 6 gallery, challenge and lantern PASS
+390 station 7 gallery, challenge and lantern PASS
+390 station 8 gallery, challenge and lantern PASS
+390 ornament 1 PASS
+390 ornament 2 PASS
+390 ornament 3 PASS
+390 ornament 4 PASS
+390 ornament 5 PASS
+390 ornament 6 PASS
+390 ornament 7 PASS
+390 ornament 8 PASS
+390 ornament 9 PASS
+390 ornament 10 PASS
+390 ornament 11 PASS
+390 ornament 12 PASS
+390 ornament 13 PASS
+390 ornament 14 PASS
+390 ornament 15 PASS
+390 ornament 16 PASS
+390 controls, map, zoom, touch, keyboard, guided, 40 photo views, 8 activities, 16 ornaments, share/copy, postcard, progress save and reset PASS
+Bell playback and mute controls PASS
+1365 station 1 gallery, challenge and lantern PASS
+1365 station 2 gallery, challenge and lantern PASS
+1365 station 3 gallery, challenge and lantern PASS
+1365 station 4 gallery, challenge and lantern PASS
+1365 station 5 gallery, challenge and lantern PASS
+1365 station 6 gallery, challenge and lantern PASS
+1365 station 7 gallery, challenge and lantern PASS
+1365 station 8 gallery, challenge and lantern PASS
+1365 ornament 1 PASS
+1365 ornament 2 PASS
+1365 ornament 3 PASS
+1365 ornament 4 PASS
+1365 ornament 5 PASS
+1365 ornament 6 PASS
+1365 ornament 7 PASS
+1365 ornament 8 PASS
+1365 ornament 9 PASS
+1365 ornament 10 PASS
+1365 ornament 11 PASS
+1365 ornament 12 PASS
+1365 ornament 13 PASS
+1365 ornament 14 PASS
+1365 ornament 15 PASS
+1365 ornament 16 PASS
+1365 controls, map, zoom, touch, keyboard, guided, 40 photo views, 8 activities, 16 ornaments, share/copy, postcard, progress save and reset PASS
+Bell playback and mute controls PASS
+Progress restored from new runtime (8 lanterns, 16 ornaments, 8 charms) PASS
+END-TO-END PASS
